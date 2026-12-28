@@ -1,0 +1,15 @@
+# Salidas de compilación
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Paquetes
+packages/
+
+# Registros del add-on
+*.log
+*.log.anterior
